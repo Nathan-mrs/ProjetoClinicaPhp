@@ -2,6 +2,8 @@
 
 namespace Luizlins\Projeto01\Infraestrutura\Configuracoes;
 
+use Exception;
+
 class Telefone
 {
 
@@ -16,4 +18,8 @@ class Telefone
         $this->numero = preg_replace('/(\d{2})(\d{5})(\d{4})/', '($1)$2-$3', $digitos);
     }
     
+    public function recuperarNumero(): string
+    {
+        return $this->numero;
+    }
 }

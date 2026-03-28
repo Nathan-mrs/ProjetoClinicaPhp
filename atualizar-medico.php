@@ -5,7 +5,7 @@ use Luizlins\Projeto01\Infraestrutura\Repositorios\RepositorioMedico;
 
 require_once "vendor/autoload.php";
 
-$medico = new Medico(2, "CRM/PI 2222", "Bento Luiz", "Oftamologista");
+$medico = new Medico(2, "CRM/PI 2223", "Nathan Almeida", "Oftamologista");
 
 $pdoMedico = new RepositorioMedico();
 $resposta = $pdoMedico->atualizar($medico);

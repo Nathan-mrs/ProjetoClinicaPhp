@@ -4,11 +4,14 @@ $caminhoBanco = __DIR__ . "/banco.sqlite";
 $pdo = new PDO("sqlite:$caminhoBanco");
 
 $pdo->exec("
+    DROP TABLE IF EXISTS medicos;
+    DROP TABLE IF EXISTS pacientes;
+
     CREATE TABLE medicos (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
-        crm TEXT,
-        nome TEXT,
-        especialidade TEXT
+        crm TEXT NOT NULL,
+        nome TEXT NOT NULL,
+        especialidade TEXT NOT NULL
     );
 
     CREATE TABLE pacientes (
